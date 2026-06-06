@@ -1,0 +1,7 @@
+code,type,amount,description,minimum_spend,usage_limit,applies_to
+BITE10,percent,10,"10 percent off first online order",25,500,All menu items
+PICKUP5,fixed_cart,5,"5 off pickup orders over 30",30,300,Pickup orders
+FAMILY15,percent,15,"15 percent off family meal orders",40,200,Family Meals
+LUNCH20,percent,20,"Weekday lunch promotion",20,250,Selected lunch items
+FREEDRINK,fixed_product,5,"Free drink-style credit for orders over 25",25,200,Drinks
+
